@@ -1,0 +1,38 @@
+/* Ember Fist: Rooftop Rumble — page chrome around the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0b18;
+  color: #e8e4d8;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage-wrap {
+  width: 1280px;
+  max-width: 100vw;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #141428;
+  border: 2px solid #3a2c5a;
+  border-radius: 6px;
+  box-shadow: 0 0 42px rgba(255, 110, 40, 0.18), 0 0 24px rgba(0, 0, 0, 0.6);
+}
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  justify-content: center;
+  padding: 10px 6px 4px;
+  font-size: 13px;
+  color: #b9b2a4;
+}
+#help b { color: #ffb347; }
